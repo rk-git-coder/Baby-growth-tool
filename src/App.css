@@ -1,0 +1,139 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: auto;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+.download-btn {
+  margin-top: 20px;
+}
+
+/* navbar */
+.navbar {
+  background-color: #f3f4f6;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500;
+}
+
+.footer {
+  background-color: #f3f4f6;
+  padding: 10px;
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+.navbar a:hover {
+  color: #2563eb;
+}
+input {
+  width: 100%;
+  max-width: 200px;
+}
+/* 📱 Mobile (up to 600px) */
+@media only screen and (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+  }
+
+  .navbar .logo {
+    font-size: 1.2rem;
+  }
+}
+
+/* 💻 Laptop (between 601px and 1024px) */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .navbar ul {
+    gap: 15px;
+  }
+
+  .navbar .logo {
+    font-size: 1.3rem;
+  }
+}
+
+/* 🖥️ Desktop (above 1024px) */
+@media only screen and (min-width: 1025px) {
+  .navbar {
+    padding: 10px 30px;
+  }
+
+  .navbar ul {
+    gap: 25px;
+  }
+
+  .navbar .logo {
+    font-size: 1.6rem;
+  }
+}
